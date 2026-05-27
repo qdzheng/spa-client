@@ -1,0 +1,25 @@
+# Gradle files and build caches
+.gradle/
+build/
+app/build/
+.kotlin/
+.cxx/
+app/.cxx/
+
+# Local developer configuration (SDK/NDK absolute paths)
+local.properties
+
+# Log files and dumps
+*.log
+logcat_dump.txt
+
+# Android Studio and IntelliJ IDEA files
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
