@@ -1,7 +1,7 @@
-package com.zane.fwknopclient.spa
+package com.github.spaclient.spa
 
 import android.util.Patterns
-import com.zane.fwknopclient.model.SpaProfile
+import com.github.spaclient.model.SpaProfile
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import java.net.DatagramPacket

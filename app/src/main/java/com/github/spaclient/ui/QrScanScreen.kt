@@ -1,4 +1,4 @@
-package com.zane.fwknopclient.ui
+package com.github.spaclient.ui
 
 import android.Manifest
 import android.annotation.SuppressLint
@@ -42,9 +42,9 @@ import com.google.mlkit.vision.barcode.BarcodeScannerOptions
 import com.google.mlkit.vision.barcode.BarcodeScanning
 import com.google.mlkit.vision.barcode.common.Barcode
 import com.google.mlkit.vision.common.InputImage
-import com.zane.fwknopclient.model.SpaProfile
-import com.zane.fwknopclient.ui.theme.*
-import com.zane.fwknopclient.ui.viewmodel.ProfileViewModel
+import com.github.spaclient.model.SpaProfile
+import com.github.spaclient.ui.theme.*
+import com.github.spaclient.ui.viewmodel.ProfileViewModel
 import java.util.concurrent.Executors
 
 @OptIn(ExperimentalMaterial3Api::class)

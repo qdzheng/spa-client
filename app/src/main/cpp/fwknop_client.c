@@ -37,7 +37,7 @@ fko_errmsg(char *msg, int res) {
 }
 
 JNIEXPORT jstring JNICALL
-Java_com_zane_fwknopclient_spa_SpaGenerator_generateSpaPacketNative(
+Java_com_github_spaclient_spa_SpaGenerator_generateSpaPacketNative(
     JNIEnv* env, jobject thiz,
     jstring jallowip, jstring jaccess, jstring jpasswd, jboolean jpasswd_b64,
     jstring jhmac, jboolean jhmac_b64, jstring jdigest_type, jstring jhmac_type,

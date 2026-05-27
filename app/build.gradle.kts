@@ -5,12 +5,12 @@ plugins {
 }
 
 android {
-    namespace = "com.zane.fwknopclient"
+    namespace = "com.github.spaclient"
     compileSdk = 34
     ndkVersion = "28.2.13676358"
 
     defaultConfig {
-        applicationId = "com.zane.fwknopclient"
+        applicationId = "com.github.spaclient"
         minSdk = 26
         targetSdk = 34
         versionCode = 1

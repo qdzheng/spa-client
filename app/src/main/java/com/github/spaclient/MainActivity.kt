@@ -1,4 +1,4 @@
-package com.zane.fwknopclient
+package com.github.spaclient
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
@@ -12,12 +12,12 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
-import com.zane.fwknopclient.ui.ProfileEditScreen
-import com.zane.fwknopclient.ui.ProfileListScreen
-import com.zane.fwknopclient.ui.QrScanScreen
-import com.zane.fwknopclient.ui.theme.DeepSpaceBlack
-import com.zane.fwknopclient.ui.theme.FwknopClientTheme
-import com.zane.fwknopclient.ui.viewmodel.ProfileViewModel
+import com.github.spaclient.ui.ProfileEditScreen
+import com.github.spaclient.ui.ProfileListScreen
+import com.github.spaclient.ui.QrScanScreen
+import com.github.spaclient.ui.theme.DeepSpaceBlack
+import com.github.spaclient.ui.theme.FwknopClientTheme
+import com.github.spaclient.ui.viewmodel.ProfileViewModel
 
 class MainActivity : ComponentActivity() {
 

@@ -1,4 +1,4 @@
-package com.zane.fwknopclient.ui
+package com.github.spaclient.ui
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
@@ -20,9 +20,9 @@ import androidx.compose.ui.text.input.PasswordVisualTransformation
 import androidx.compose.ui.text.input.VisualTransformation
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.zane.fwknopclient.model.SpaProfile
-import com.zane.fwknopclient.ui.theme.*
-import com.zane.fwknopclient.ui.viewmodel.ProfileViewModel
+import com.github.spaclient.model.SpaProfile
+import com.github.spaclient.ui.theme.*
+import com.github.spaclient.ui.viewmodel.ProfileViewModel
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable

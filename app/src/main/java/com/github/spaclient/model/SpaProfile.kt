@@ -1,4 +1,4 @@
-package com.zane.fwknopclient.model
+package com.github.spaclient.model
 
 import kotlinx.serialization.Serializable
 import java.util.UUID

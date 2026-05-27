@@ -1,10 +1,10 @@
-package com.zane.fwknopclient.data
+package com.github.spaclient.data
 
 import android.content.Context
 import android.content.SharedPreferences
 import androidx.security.crypto.EncryptedSharedPreferences
 import androidx.security.crypto.MasterKey
-import com.zane.fwknopclient.model.SpaProfile
+import com.github.spaclient.model.SpaProfile
 import kotlinx.serialization.encodeToString
 import kotlinx.serialization.json.Json
 

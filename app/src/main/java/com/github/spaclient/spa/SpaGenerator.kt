@@ -1,7 +1,7 @@
-package com.zane.fwknopclient.spa
+package com.github.spaclient.spa
 
 import android.util.Log
-import com.zane.fwknopclient.model.SpaProfile
+import com.github.spaclient.model.SpaProfile
 
 object SpaGenerator {
     init {

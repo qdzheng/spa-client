@@ -1,14 +1,14 @@
-package com.zane.fwknopclient.service
+package com.github.spaclient.service
 
 import android.content.Intent
 import android.os.Build
 import android.service.quicksettings.Tile
 import android.service.quicksettings.TileService
 import android.widget.Toast
-import com.zane.fwknopclient.MainActivity
-import com.zane.fwknopclient.data.ProfileRepository
-import com.zane.fwknopclient.model.SpaProfile
-import com.zane.fwknopclient.spa.SpaSender
+import com.github.spaclient.MainActivity
+import com.github.spaclient.data.ProfileRepository
+import com.github.spaclient.model.SpaProfile
+import com.github.spaclient.spa.SpaSender
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.cancel

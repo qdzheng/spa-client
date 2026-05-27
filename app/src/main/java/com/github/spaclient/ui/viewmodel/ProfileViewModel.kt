@@ -1,11 +1,11 @@
-package com.zane.fwknopclient.ui.viewmodel
+package com.github.spaclient.ui.viewmodel
 
 import android.app.Application
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
-import com.zane.fwknopclient.data.ProfileRepository
-import com.zane.fwknopclient.model.SpaProfile
-import com.zane.fwknopclient.spa.SpaSender
+import com.github.spaclient.data.ProfileRepository
+import com.github.spaclient.model.SpaProfile
+import com.github.spaclient.spa.SpaSender
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
