@@ -15,6 +15,8 @@ This client generates Single Packet Authorization (SPA) packets to open firewall
 
 ## Screenshots / UI
 The UI is built with Jetpack Compose using modern dark aesthetics and neon indicators for knocking states (Resolving IP, Transmitting, and Authorization Status).
+<img width="1096" height="2560" alt="Dashboard" src="https://github.com/user-attachments/assets/c22e398a-4b04-43d3-b066-9e90d612c309" />
+<img width="1096" height="2560" alt="Edit profile" src="https://github.com/user-attachments/assets/58783a44-dc4b-4866-9c8e-328539401987" />
 
 ## Build Instructions
 
